@@ -1,0 +1,5 @@
+streamlit
+replicate
+PyPDF2
+ollama
+reportlab
